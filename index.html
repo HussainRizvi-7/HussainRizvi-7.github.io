@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jalees Hussain Rizvi</title>
+<meta name="claude:search" content="A personal portfolio website for a computer science student building applied AI: on-device computer vision, retrieval services and backends. It lists skills, finished projects, ongoing work, education and contact links. Clean engineering look with a cobalt title strip, white panels and an illustrated phone running obstacle detection. Also a developer portfolio, resume site or personal homepage.">
+<meta name="description" content="Jalees Hussain Rizvi, Computer Science student at COMSATS University Islamabad (class of 2027), building applied AI: on-device computer vision, retrieval services and the backends around them.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jalees Hussain Rizvi, AI/ML portfolio">
+<meta property="og:description" content="Computer Science student at COMSATS Islamabad (class of 2027) building on-device computer vision, retrieval services and Python backends.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231240e0'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EJR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0d0f14,#e8ebf5);--soft:light-dark(#4a5060,#a3aac0);
+--zone:light-dark(#eef2ff,#121833);--line:light-dark(#d7ddf0,#222a4a);--card:light-dark(#ffffff,#0f1426);
+--cobalt:#1240e0;--cob-ink:light-dark(#1240e0,#7d9bff);--on:#ffffff;
+--scene1:light-dark(#dfe5f7,#1a2142);--scene2:light-dark(#c4cdea,#273160);--scene3:light-dark(#a9b4dc,#36427a);
+--phone:light-dark(#11141c,#05070d);--hot:#ff5a36}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(36px,5.4vw,56px);font-weight:700;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:600}
+h3{font-size:20px;font-weight:600}
+p{margin:0 0 12px}
+a{color:var(--cob-ink)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--cobalt);color:var(--on);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 20px;min-height:60px}
+nav b{font:600 18px "Space Grotesk",sans-serif}
+nav ul{display:flex;flex-wrap:wrap;gap:2px 18px;list-style:none;margin:0;padding:0}
+nav a{color:var(--on);text-decoration:none;display:inline-block;padding:10px 0;font-size:15px}
+nav a:hover{text-decoration:underline}
+
+/* hero */
+.hero{background:var(--zone)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--soft);margin-bottom:18px}
+.status i{width:10px;height:10px;border-radius:50%;background:#1fbf75;display:inline-block}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--ink);max-width:36em;margin-top:18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid var(--cobalt)}
+.btn.p{background:var(--cobalt);color:var(--on)}
+.btn.s{color:var(--cob-ink);background:transparent;border-color:var(--cob-ink)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:30px;padding-top:20px;border-top:1px solid var(--line);font-size:15px}
+.facts b{display:block;font:600 22px "Space Grotesk",sans-serif}
+.facts span{color:var(--soft)}
+figure{margin:0}
+figure svg{width:100%;height:auto;display:block;max-height:560px}
+figcaption{font-size:13px;color:var(--soft);text-align:center;margin-top:8px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.mono{width:180px;height:180px;border-radius:50%;background:var(--cobalt);color:var(--on);display:grid;place-items:center;font:700 60px "Space Grotesk",sans-serif}
+.about p{font-size:17px;max-width:40em}
+.about h2{margin-bottom:16px}
+
+/* skills */
+.skills{background:var(--zone)}
+.skills h2{margin-bottom:8px}
+.sub{color:var(--soft);margin-bottom:26px;max-width:46em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.panel h3{font-size:17px;margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.tags li{font-size:14px;padding:4px 10px;border-radius:999px;background:var(--zone);border:1px solid var(--line)}
+.tags li.l{border-style:dashed;color:var(--soft)}
+.key{font-size:13px;color:var(--soft);margin-top:14px}
+
+/* projects */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column}
+.card h3{margin-bottom:6px}
+.stack{font-size:14px;color:var(--cob-ink);font-weight:500;margin-bottom:12px}
+.card ul{margin:0 0 12px;padding-left:18px}
+.card li{margin-bottom:6px}
+.card .more{margin-top:auto;font-size:15px;font-weight:600}
+.big{font:700 34px "Space Grotesk",sans-serif;color:var(--cob-ink);line-height:1}
+.bigrow{display:flex;gap:22px;flex-wrap:wrap;margin:6px 0 14px}
+.bigrow span{display:block;font-size:13px;color:var(--soft);margin-top:4px}
+
+/* ongoing */
+.ongoing{background:var(--cobalt);color:var(--on)}
+.ongoing .sub{color:#d6defc}
+.ongoing .card{background:#0f2fa8;border-color:#3a63ef;color:var(--on)}
+.ongoing .stack{color:#bfcdff}
+.badge{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--on);color:var(--cobalt);margin-bottom:12px}
+.ongoing .card p.now{font-size:14px;color:#d6defc;margin-top:auto;padding-top:10px;border-top:1px solid #3a63ef}
+
+/* education */
+.edu .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(20px,4vw,48px)}
+.edu h2{margin-bottom:18px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{padding:12px 0;border-top:1px solid var(--line)}
+.rows li:last-child{border-bottom:1px solid var(--line)}
+.rows b{display:block}
+.rows span{color:var(--soft);font-size:15px}
+
+/* contact */
+.contact{background:var(--zone)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.links{list-style:none;margin:0;padding:0}
+.links li{display:flex;flex-wrap:wrap;gap:4px 14px;padding:14px 0;border-top:1px solid var(--line);font-size:17px}
+.links li:last-child{border-bottom:1px solid var(--line)}
+.links b{width:110px;font-weight:600}
+.links a{overflow-wrap:anywhere}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft)}
+@media(max-width:760px){
+ .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .mono{width:120px;height:120px;font-size:42px}
+ figure svg{max-height:440px}
+ nav ul{gap:0 14px}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+ <div class="wrap">
+  <b>Jalees Hussain Rizvi</b>
+  <ul>
+   <li><a href="#about">About</a></li>
+   <li><a href="#skills">Skills</a></li>
+   <li><a href="#projects">Projects</a></li>
+   <li><a href="#ongoing">Ongoing</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul>
+ </div>
+</nav>
+
+<header class="hero band">
+ <div class="wrap">
+  <div>
+   <p class="status"><i></i>Open to AI/ML internships, remote</p>
+   <h1>I build applied AI that runs on real devices, with the backend around it.</h1>
+   <p class="lead">Computer Science student at COMSATS University Islamabad, class of 2027. I work on on-device computer vision, retrieval and question-answering services, and the Python APIs that tie them together.</p>
+   <div class="btns">
+    <a class="btn p" href="#projects">See my projects</a>
+    <a class="btn s" href="resume.pdf">Download resume</a>
+    <a class="btn s" href="https://github.com/HussainRizvi-7">GitHub</a>
+   </div>
+   <div class="facts">
+    <div><b>4</b><span>finished projects</span></div>
+    <div><b>3</b><span>ongoing</span></div>
+    <div><b>2027</b><span>graduating</span></div>
+   </div>
+  </div>
+  <figure>
+   <svg viewBox="0 0 400 560" role="img" aria-labelledby="figt">
+    <title id="figt">A phone running an obstacle detection app: a chair in the centre of a corridor is boxed and marked 2.4 metres away, and the phone says "Chair ahead".</title>
+    <defs>
+     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--scene1)"/><stop offset="1" stop-color="var(--scene2)"/></linearGradient>
+     <linearGradient id="depth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1240e0" stop-opacity="0"/><stop offset="1" stop-color="#ff5a36" stop-opacity=".35"/></linearGradient>
+     <clipPath id="scr"><rect x="66" y="58" width="268" height="440" rx="18"/></clipPath>
+    </defs>
+    <ellipse cx="205" cy="540" rx="150" ry="12" fill="var(--scene3)" opacity=".5"/>
+    <rect x="50" y="34" width="300" height="490" rx="38" fill="var(--phone)"/>
+    <rect x="54" y="38" width="292" height="482" rx="35" fill="none" stroke="#3a4258" stroke-width="2"/>
+    <g clip-path="url(#scr)">
+     <rect x="66" y="58" width="268" height="440" fill="url(#sky)"/>
+     <polygon points="66,58 170,210 170,300 66,498" fill="var(--scene2)"/>
+     <polygon points="334,58 230,210 230,300 334,498" fill="var(--scene3)"/>
+     <polygon points="170,300 230,300 334,498 66,498" fill="var(--scene1)"/>
+     <rect x="170" y="210" width="60" height="90" fill="var(--scene1)" opacity=".7"/>
+     <polygon points="170,300 230,300 334,498 66,498" fill="url(#depth)"/>
+     <line x1="155" y1="330" x2="245" y2="330" stroke="var(--scene3)" stroke-width="1.5"/>
+     <line x1="130" y1="380" x2="270" y2="380" stroke="var(--scene3)" stroke-width="1.5"/>
+     <line x1="100" y1="440" x2="300" y2="440" stroke="var(--scene3)" stroke-width="1.5"/>
+     <!-- chair -->
+     <g>
+      <ellipse cx="203" cy="402" rx="40" ry="6" fill="#000" opacity=".18"/>
+      <rect x="176" y="320" width="50" height="50" rx="4" fill="#6b4a33"/>
+      <rect x="176" y="320" width="50" height="8" rx="3" fill="#8a6448"/>
+      <rect x="170" y="364" width="64" height="12" rx="3" fill="#7a5740"/>
+      <rect x="174" y="376" width="6" height="26" fill="#4e3524"/>
+      <rect x="224" y="376" width="6" height="26" fill="#4e3524"/>
+     </g>
+     <!-- door -->
+     <rect x="96" y="210" width="30" height="120" fill="var(--scene3)" transform="skewY(14)"/>
+     <!-- zones -->
+     <line x1="155" y1="58" x2="155" y2="498" stroke="#fff" stroke-dasharray="4 6" stroke-width="1.5" opacity=".8"/>
+     <line x1="245" y1="58" x2="245" y2="498" stroke="#fff" stroke-dasharray="4 6" stroke-width="1.5" opacity=".8"/>
+     <text x="110" y="482" fill="#fff" font-size="13" font-family="Inter,sans-serif" text-anchor="middle" opacity=".9">left</text>
+     <text x="200" y="482" fill="#fff" font-size="13" font-family="Inter,sans-serif" text-anchor="middle" font-weight="600">centre</text>
+     <text x="290" y="482" fill="#fff" font-size="13" font-family="Inter,sans-serif" text-anchor="middle" opacity=".9">right</text>
+     <!-- detection box -->
+     <rect x="164" y="310" width="74" height="98" fill="none" stroke="#ff5a36" stroke-width="3" rx="3"/>
+     <rect x="164" y="290" width="104" height="22" fill="#ff5a36" rx="3"/>
+     <text x="171" y="305" fill="#fff" font-size="13" font-family="Inter,sans-serif" font-weight="600">chair · 2.4 m</text>
+     <!-- top bar -->
+     <rect x="66" y="58" width="268" height="44" fill="#1240e0"/>
+     <circle cx="88" cy="80" r="5" fill="#1fbf75"/>
+     <text x="100" y="85" fill="#fff" font-size="14" font-family="Space Grotesk,Inter,sans-serif" font-weight="600">Offline mode</text>
+    </g>
+    <rect x="170" y="44" width="60" height="8" rx="4" fill="#2a3042"/>
+    <!-- speech bubble -->
+    <g>
+     <rect x="200" y="120" width="186" height="52" rx="14" fill="var(--card)" stroke="var(--cobalt)" stroke-width="2"/>
+     <polygon points="226,172 246,172 230,188" fill="var(--card)" stroke="var(--cobalt)" stroke-width="2" stroke-linejoin="round"/>
+     <rect x="224" y="168" width="24" height="5" fill="var(--card)"/>
+     <text x="216" y="144" fill="var(--ink)" font-size="15" font-family="Space Grotesk,Inter,sans-serif" font-weight="600">"Chair ahead, stop."</text>
+     <text x="216" y="162" fill="var(--soft)" font-size="12" font-family="Inter,sans-serif">spoken in English or Urdu</text>
+    </g>
+   </svg>
+   <figcaption>Illustration of NOVA, my final-year project: obstacle detection and distance on a phone, fully offline.</figcaption>
+  </figure>
+ </div>
+</header>
+
+<section id="about" class="about band">
+ <div class="wrap">
+  <div class="mono" aria-hidden="true">JR</div>
+  <div>
+   <h2>About me</h2>
+   <p>I'm Syed Muhammad Jalees Hussain Rizvi, a BS Computer Science student at COMSATS University Islamabad, graduating in 2027. I want to become an AI engineer who ships whole systems, not only trained models.</p>
+   <p>Most of my work sits where models meet constraints: making a network small enough to run on a cheap phone, building a retrieval service that answers questions over real data, or setting up an evaluation that tells me honestly whether a model is better than a simple baseline.</p>
+   <p>Right now I'm building NOVA, an offline navigation aid for visually impaired people, as my final-year project. On my own time I've started Overpass, a satellite flood-mapping project, and designed SignBridge AI, a sign language glove.</p>
+  </div>
+ </div>
+</section>
+
+<section id="skills" class="skills band">
+ <div class="wrap">
+  <h2>Skills</h2>
+  <p class="sub">Tools I've used in the projects on this page. Dashed ones I'm still learning.</p>
+  <div class="grid">
+   <div class="panel"><h3>AI and machine learning</h3><ul class="tags"><li>PyTorch</li><li>TensorFlow / Keras</li><li>CNNs</li><li>Computer vision</li><li>scikit-learn</li><li>NumPy</li><li>Pandas</li></ul></div>
+   <div class="panel"><h3>LLMs and retrieval</h3><ul class="tags"><li>RAG</li><li>LangChain</li><li>LangGraph</li><li>LangSmith</li><li>FAISS</li><li>OpenAI API</li></ul></div>
+   <div class="panel"><h3>On-device AI and mobile</h3><ul class="tags"><li>TensorFlow Lite</li><li>Quantization</li><li>Flutter</li><li>Android</li><li class="l">Kotlin</li><li class="l">Jetpack Compose</li></ul></div>
+   <div class="panel"><h3>Backend and APIs</h3><ul class="tags"><li>Python</li><li>FastAPI</li><li>REST API design</li><li>Pydantic</li><li>API integration</li><li>n8n</li></ul></div>
+   <div class="panel"><h3>Data and storage</h3><ul class="tags"><li>SQL</li><li>SQLite</li><li>PostgreSQL</li><li>FAISS indexes</li></ul></div>
+   <div class="panel"><h3>Tools</h3><ul class="tags"><li>Git and GitHub</li><li>Docker</li><li>AWS EC2</li><li>Linux</li><li>pytest</li><li>GitHub Actions</li></ul></div>
+  </div>
+  <p class="key">Languages: English (professional), Urdu (native), Punjabi (native).</p>
+ </div>
+</section>
+
+<section id="projects" class="band">
+ <div class="wrap">
+  <h2>Projects</h2>
+  <p class="sub">Finished work.</p>
+  <div class="cards">
+
+   <article class="card">
+    <h3>YouTube transcript Q&amp;A service</h3>
+    <p class="stack">Python · FastAPI · LangGraph · FAISS · OpenAI API · LangSmith</p>
+    <ul>
+     <li>Ask questions about any YouTube video and get answers grounded in its transcript.</li>
+     <li>Ingestion pipeline pulls transcripts, chunks them, embeds them and indexes them in FAISS.</li>
+     <li>FastAPI endpoints with request validation and per-session memory for follow-up questions.</li>
+     <li>LangGraph agent with tool calling, traced in LangSmith to debug each step.</li>
+    </ul>
+   </article>
+
+   <article class="card">
+    <h3>On-device plant disease detection</h3>
+    <p class="stack">Python · TensorFlow / Keras · TensorFlow Lite · Flutter</p>
+    <div class="bigrow"><div><div class="big">38</div><span>disease classes</span></div><div><div class="big">85%</div><span>test accuracy</span></div></div>
+    <ul>
+     <li>Custom CNN trained on the PlantVillage dataset.</li>
+     <li>Quantized and converted to TensorFlow Lite, then shipped in a Flutter app that works with no internet.</li>
+    </ul>
+   </article>
+
+   <article class="card">
+    <h3>Law case management backend</h3>
+    <p class="stack">Python · FastAPI · SQLite</p>
+    <ul>
+     <li>REST API for creating, reading, updating and deleting case records, with JWT authentication.</li>
+     <li>Endpoints that assign officers to cases and track case updates.</li>
+     <li>Designed the API and the database model on my own.</li>
+    </ul>
+   </article>
+
+   <article class="card">
+    <h3>News sentiment pipeline</h3>
+    <p class="stack">n8n · News API · OpenAI API · WhatsApp Business API · Gmail API</p>
+    <ul>
+     <li>Pulls live news, classifies sentiment and writes summaries with the OpenAI API.</li>
+     <li>Sends tagged digests to WhatsApp and Gmail, chaining four services with conditional routing and no manual steps.</li>
+    </ul>
+   </article>
+
+  </div>
+ </div>
+</section>
+
+<section id="ongoing" class="ongoing band">
+ <div class="wrap">
+  <h2>Ongoing work</h2>
+  <p class="sub">Projects I'm working on. Results here are early and will change.</p>
+  <div class="cards">
+
+   <article class="card">
+    <span class="badge">Final-year project · in progress</span>
+    <h3>NOVA: Navigation and Obstacle Vision Assistant</h3>
+    <p class="stack">Kotlin · Jetpack Compose · on-device object detection · depth estimation</p>
+    <p>An Android app that helps visually impaired people walk safely. The phone camera finds obstacles, estimates how far away they are, and warns the user by voice (English and Urdu) and vibration. Everything runs offline, aimed at low-cost phones.</p>
+    <p class="now">Now: running feasibility experiments, converting models and timing them on real phones. Two-person team project.</p>
+   </article>
+
+   <article class="card">
+    <span class="badge">Personal project · paused</span>
+    <h3>Overpass: satellite flood mapping</h3>
+    <p class="stack">Python · Sen1Floods11 radar data · pytest · GitHub Actions</p>
+    <p>Maps flooded areas from satellite radar images, designed for a small onboard computer that can only send back a limited amount of data. The focus is honest evaluation: it is tested on regions the model has never seen, and the plan adds a check that blocks any retrained model that does worse.</p>
+    <p class="now">Paused for now. Done: evaluation set and a simple threshold baseline (average IoU 0.50 on unseen regions). Next: a learned model that has to beat it.</p>
+   </article>
+
+
+
+   <article class="card">
+    <span class="badge">Design stage</span>
+    <h3>SignBridge AI: sign language glove</h3>
+    <p class="stack">Wearable sensors · machine learning · embedded hardware</p>
+    <p>A smart wearable glove that translates sign language, so deaf and hard-of-hearing signers can be understood by people who don't sign.</p>
+    <p class="now">Done so far: hardware parts list, model architecture and the limits for running it on the device.</p>
+   </article>
+
+  </div>
+ </div>
+</section>
+
+<section class="edu band">
+ <div class="wrap">
+  <div>
+   <h2>Education</h2>
+   <ul class="rows">
+    <li><b>BS Computer Science, COMSATS University Islamabad</b><span>2023 to 2027 (expected)</span></li>
+    <li><b>Relevant courses</b><span>Machine Learning, Computer Vision, Data Structures and Algorithms, Databases, Operating Systems, Parallel and Distributed Computing, Object-Oriented Programming</span></li>
+   </ul>
+  </div>
+  <div>
+   <h2>Certifications</h2>
+   <ul class="rows">
+    <li><b>Coursera, Andrew Ng</b><span>Supervised Machine Learning · Advanced Learning Algorithms · Unsupervised Learning</span></li>
+    <li><b>Supervised Learning with scikit-learn</b><span>DataCamp</span></li>
+    <li><b>FastAPI and Docker</b><span>CampusX</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="contact band">
+ <div class="wrap">
+  <div>
+   <h2>Let's talk</h2>
+   <p class="sub" style="margin-top:12px">I'm looking for AI/ML internships, remote. The quickest way to reach me is email or LinkedIn.</p>
+   <div class="btns"><a class="btn p" href="resume.pdf">Download resume</a></div>
+  </div>
+  <ul class="links">
+   <li><b>Email</b><a href="mailto:jaleeshussain1424@gmail.com">jaleeshussain1424@gmail.com</a></li>
+   <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/jalees-hussain-58509a1a0">linkedin.com/in/jalees-hussain-58509a1a0</a></li>
+   <li><b>GitHub</b><a href="https://github.com/HussainRizvi-7">github.com/HussainRizvi-7</a></li>
+   <li><b>Location</b><span>Islamabad, Pakistan</span></li>
+  </ul>
+ </div>
+</section>
+
+<footer><div class="wrap">© <span id="yr">2026</span> Jalees Hussain Rizvi</div></footer>
+
+<script>{const y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();}</script>
+</body>
+</html>
